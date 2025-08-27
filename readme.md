@@ -1,0 +1,1 @@
+## a text editor to be built on rust & cpp that bypasses the default windows screen recording so it cant be seen on gmeet,zoom and similar screensharing softwares
